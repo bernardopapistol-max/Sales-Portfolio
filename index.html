@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bernardo Papistol, CLSSYB — Sales Enablement & Operations</title>
+  <meta name="description" content="Sales Enablement Manager & Operations Leader. Math teacher turned revenue architect scaling teams, coaching reps, and driving quota attainment." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#111114',
+            elevated: '#18181c',
+            borderDark: '#27272a',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(6, 182, 212, 0.07), transparent 35%),
+        linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+    .glass {
+      background: rgba(17, 17, 20, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 999px;
+      background: #27272a;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #10b981;
+      border: 2px solid #09090b;
+      cursor: pointer;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.18);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-obsidian/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center font-mono font-bold text-emerald-400 text-sm">
+          N
+        </span>
+        <span class="font-semibold tracking-tight text-zinc-100">Bernardo <span class="text-zinc-500 font-normal">| Nard</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#calculator" class="hover:text-white transition">ROI Calculator</a>
+        <a href="#experience" class="hover:text-white transition">Experience</a>
+        <a href="#skills" class="hover:text-white transition">Skills</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-zinc-100 text-zinc-950 font-medium hover:bg-emerald-400 transition">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-6">
+
+    <!-- Hero -->
+    <section class="pt-20 pb-16 md:pt-28 md:pb-20">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/25 bg-emerald-500/10 text-emerald-300 text-xs font-mono mb-7">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Open to Sales Enablement, RevOps & Team Scaling Roles
+      </div>
+
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.1] max-w-4xl">
+        Numbers don't lie.
+        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 mt-1">
+          I build the systems & coaching that move quota.
+        </span>
+      </h1>
+
+      <p class="mt-6 text-lg md:text-xl text-zinc-400 max-w-2xl leading-relaxed">
+        I'm <strong class="text-zinc-100 font-semibold">Bernardo Papistol, CLSSYB</strong> — a former Mathematics Teacher turned <strong class="text-zinc-100 font-semibold">Manager of Sales Enablement & Operations</strong> based in Cebu, Philippines. I translate revenue strategy into coaching frameworks, playbooks, and front-line leadership.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#calculator" class="px-6 py-3 rounded-xl bg-emerald-500 text-zinc-950 font-semibold hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/15">
+          Try the Quota ROI Calculator
+        </a>
+        <a href="https://linkedin.com/in/nard-p-018695238" target="_blank" rel="noopener" class="px-6 py-3 rounded-xl glass text-zinc-100 font-medium hover:border-zinc-500 transition">
+          Connect on LinkedIn ↗
+        </a>
+        <a href="mailto:bernardopapistol@gmail.com" class="px-5 py-3 text-sm font-mono text-zinc-400 hover:text-emerald-300 transition">
+          bernardopapistol@gmail.com
+        </a>
+      </div>
+
+      <!-- Proof Metrics -->
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass rounded-2xl p-5">
+          <div class="font-mono text-3xl font-bold text-emerald-400">107%+</div>
+          <div class="text-sm text-zinc-400 mt-1">Monthly quota attainment leading 10 SaaS reps</div>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <div class="font-mono text-3xl font-bold text-cyan-400">142–161%</div>
+          <div class="text-sm text-zinc-400 mt-1">Quota reached by top performers coached</div>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <div class="font-mono text-3xl font-bold text-zinc-100">7 LOBs</div>
+          <div class="text-sm text-zinc-400 mt-1">Enterprise lines of business aligned at Asurion</div>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <div class="font-mono text-3xl font-bold text-zinc-100">4+ Yrs</div>
+          <div class="text-sm text-zinc-400 mt-1">Top-selling rep → Team Lead → Enablement Manager</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Differentiator -->
+    <section id="about" class="py-16 border-t border-white/5">
+      <div class="grid md:grid-cols-12 gap-10 items-start">
+        <div class="md:col-span-5">
+          <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-3">01 / The Edge</div>
+          <h2 class="text-3xl font-bold tracking-tight">Math Teacher Mindset.<br/>Enterprise Sales Execution.</h2>
+        </div>
+        <div class="md:col-span-7 space-y-5 text-zinc-400 leading-relaxed">
+          <p>
+            Before stepping into BPO, SaaS, and telco sales, I taught Mathematics at <strong class="text-zinc-200">St. Scholastica’s College</strong>. That foundation shaped how I lead today: diagnose the gap with clean data, break complex behaviors into teachable steps, and run consistent feedback loops until the numbers move.
+          </p>
+          <p>
+            As a <strong class="text-zinc-200">Lean Six Sigma Yellow Belt</strong> and sales enablement leader, I partner with Operations, Training, Quality, and senior executives to build coaching operating models, calibration standards, playbooks, and WBR/MBR/QBR cadences that stick across multiple lines of business.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-4 pt-3">
+            <div class="rounded-xl border border-white/8 bg-surface p-4">
+              <div class="text-zinc-100 font-semibold text-sm">Diagnose</div>
+              <div class="text-xs text-zinc-400 mt-1">Spot revenue leaks using sales, QA, and coaching data.</div>
+            </div>
+            <div class="rounded-xl border border-white/8 bg-surface p-4">
+              <div class="text-zinc-100 font-semibold text-sm">Coach & Scale</div>
+              <div class="text-xs text-zinc-400 mt-1">Turn team leads into consistent, calibrated coaches.</div>
+            </div>
+            <div class="rounded-xl border border-white/8 bg-surface p-4">
+              <div class="text-zinc-100 font-semibold text-sm">Sustain</div>
+              <div class="text-xs text-zinc-400 mt-1">Lock habits in via playbooks & weekly operating rhythms.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI Calculator -->
+    <section id="calculator" class="py-16 border-t border-white/5">
+      <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-3">02 / Interactive Tool</div>
+          <h2 class="text-3xl font-bold tracking-tight">Sales Team & Coaching ROI Estimator</h2>
+          <p class="text-zinc-400 mt-2 max-w-2xl">Small lifts in quota attainment compound fast across a floor. Adjust the sliders to see the revenue upside of structured coaching and enablement.</p>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-6 md:p-8 grid lg:grid-cols-12 gap-8 items-center">
+        <!-- Controls -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <label for="teamSize" class="text-zinc-300 font-medium">Sales Team Size (Reps)</label>
+              <span id="teamSizeVal" class="font-mono text-emerald-400 font-semibold">10 reps</span>
+            </div>
+            <input id="teamSize" type="range" min="3" max="100" value="10" class="w-full" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <label for="monthlyQuota" class="text-zinc-300 font-medium">Monthly Quota per Rep (USD)</label>
+              <span id="monthlyQuotaVal" class="font-mono text-emerald-400 font-semibold">$25,000</span>
+            </div>
+            <input id="monthlyQuota" type="range" min="5000" max="100000" step="1000" value="25000" class="w-full" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <label for="currentAttain" class="text-zinc-300 font-medium">Current Attainment</label>
+                <span id="currentAttainVal" class="font-mono text-zinc-200 font-semibold">85%</span>
+              </div>
+              <input id="currentAttain" type="range" min="50" max="120" value="85" class="w-full" />
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <label for="targetAttain" class="text-zinc-300 font-medium">Target Attainment</label>
+                <span id="targetAttainVal" class="font-mono text-cyan-400 font-semibold">107%</span>
+              </div>
+              <input id="targetAttain" type="range" min="60" max="160" value="107" class="w-full" />
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 pt-2">
+            <button type="button" onclick="applyPreset(10, 25000, 88, 107)" class="text-xs font-mono px-3 py-1.5 rounded-lg border border-white/10 hover:border-emerald-500/40 text-zinc-300 transition">
+              Nard's SaaS Team (107%)
+            </button>
+            <button type="button" onclick="applyPreset(25, 30000, 82, 105)" class="text-xs font-mono px-3 py-1.5 rounded-lg border border-white/10 hover:border-emerald-500/40 text-zinc-300 transition">
+              Mid-Size BPO Floor (25 reps)
+            </button>
+            <button type="button" onclick="applyPreset(50, 40000, 85, 110)" class="text-xs font-mono px-3 py-1.5 rounded-lg border border-white/10 hover:border-emerald-500/40 text-zinc-300 transition">
+              Enterprise Scale (50 reps)
+            </button>
+          </div>
+        </div>
+
+        <!-- Output Card -->
+        <div class="lg:col-span-5 rounded-2xl bg-obsidian/90 border border-white/10 p-6 flex flex-col justify-between h-full">
+          <div>
+            <div class="text-xs font-mono uppercase tracking-wider text-zinc-500">Projected Incremental Revenue</div>
+            <div id="annualLift" class="font-mono text-4xl font-bold text-emerald-400 mt-2">+$660,000</div>
+            <div class="text-sm text-zinc-400 mt-1">per year from a <span id="ptsLift" class="text-zinc-200 font-mono">+22 pts</span> attainment lift</div>
+
+            <div class="mt-6 space-y-3 text-sm border-t border-white/10 pt-5">
+              <div class="flex justify-between">
+                <span class="text-zinc-400">Current Monthly Revenue</span>
+                <span id="currentRev" class="font-mono text-zinc-200">$212,500</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-zinc-400">Target Monthly Revenue</span>
+                <span id="targetRev" class="font-mono text-cyan-300">$267,500</span>
+              </div>
+              <div class="flex justify-between pt-2 border-t border-white/5">
+                <span class="text-zinc-300 font-medium">Monthly Revenue Gain</span>
+                <span id="monthlyLift" class="font-mono font-semibold text-emerald-400">+$55,000</span>
+              </div>
+            </div>
+          </div>
+
+          <button id="copyBtn" type="button" onclick="copyEstimate()" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-emerald-500 hover:text-zinc-950 border border-white/10 text-sm font-medium transition">
+            Copy Summary for LinkedIn
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-16 border-t border-white/5">
+      <div class="mb-10">
+        <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-3">03 / Track Record</div>
+        <h2 class="text-3xl font-bold tracking-tight">Career Experience</h2>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Asurion -->
+        <div class="glass rounded-2xl p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-xl font-bold text-zinc-100">Sales Enablement Manager</h3>
+              <div class="text-emerald-400 font-medium text-sm">Asurion · Cebu City, PH</div>
+            </div>
+            <span class="font-mono text-xs text-zinc-400 bg-white/5 px-3 py-1 rounded-full self-start">May 2026 – Oct 2026</span>
+          </div>
+          <ul class="space-y-2 text-sm text-zinc-400 list-disc list-inside leading-relaxed">
+            <li>Defined enablement strategy and priorities across <strong class="text-zinc-200">7 enterprise lines of business</strong>, aligning Operations, Training, and Quality leaders.</li>
+            <li>Built a standardized coaching operating model and calibration standards, developing team leads through workshops and role-plays.</li>
+            <li>Diagnosed performance gaps using sales, quality, and coaching data, deploying targeted playbooks, facilitator guides, and incentive initiatives.</li>
+          </ul>
+        </div>
+
+        <!-- Holiday Factory -->
+        <div class="glass rounded-2xl p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-xl font-bold text-zinc-100">Sales Consultant, Travel Sales (Hybrid)</h3>
+              <div class="text-emerald-400 font-medium text-sm">Holiday Factory · Cebu City, PH</div>
+            </div>
+            <span class="font-mono text-xs text-zinc-400 bg-white/5 px-3 py-1 rounded-full self-start">Oct 2025 – May 2026</span>
+          </div>
+          <ul class="space-y-2 text-sm text-zinc-400 list-disc list-inside leading-relaxed">
+            <li>Managed full-cycle inbound and outbound sales, converting web form and chat leads into high-value bookings.</li>
+            <li>Refined the sales playbook alongside the CEO and Training Manager, updating knowledge bases and destination-specific training.</li>
+          </ul>
+        </div>
+
+        <!-- OfficePartners360 -->
+        <div class="glass rounded-2xl p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-zinc-100">OfficePartners360 · SaaS Tech</h3>
+              <div class="text-emerald-400 font-medium text-sm">Cebu City, PH · Promoted Twice in 3+ Years</div>
+            </div>
+            <span class="font-mono text-xs text-zinc-400 bg-white/5 px-3 py-1 rounded-full self-start">May 2022 – Oct 2025</span>
+          </div>
+
+          <div class="space-y-4 border-l border-zinc-800 pl-5 ml-1">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-semibold text-zinc-100 text-sm">Sales Team Lead (+Acting Assistant Manager)</h4>
+                <span class="font-mono text-xs text-zinc-500">Jun 2023 – Oct 2025</span>
+              </div>
+              <p class="text-sm text-zinc-400 mt-1">Led 10 reps to <strong class="text-zinc-200">107%+ monthly quota attainment</strong> and coached top performers to <strong class="text-zinc-200">142%–161%</strong>. Owned performance dashboards, WBR/MBR/QBR cycles, hiring role-plays, and client quota/incentive strategy.</p>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-semibold text-zinc-100 text-sm">Subject Matter Expert, Sales Support</h4>
+                <span class="font-mono text-xs text-zinc-500">Dec 2022 – May 2023</span>
+              </div>
+              <p class="text-sm text-zinc-400 mt-1">Resolved escalated complaints, trained teammates on product mastery, and helped leadership refine sales processes.</p>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-semibold text-zinc-100 text-sm">Sales Representative, SaaS Tech</h4>
+                <span class="font-mono text-xs text-zinc-500">May 2022 – Dec 2022</span>
+              </div>
+              <p class="text-sm text-zinc-400 mt-1">Sold cloud storage solutions as a top seller using consultative selling and technical objection handling.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Earlier Experience -->
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="glass rounded-2xl p-5">
+            <h3 class="font-semibold text-zinc-100">Mathematics Teacher</h3>
+            <div class="text-xs text-emerald-400 mt-0.5">St. Scholastica’s College · Palo, PH</div>
+            <div class="font-mono text-xs text-zinc-500 mt-1">Jun 2019 – Jul 2021</div>
+            <p class="text-sm text-zinc-400 mt-2">Designed structured lessons, tracked performance data, and gave feedback — the root of an analytical, coaching-led style.</p>
+          </div>
+          <div class="glass rounded-2xl p-5">
+            <h3 class="font-semibold text-zinc-100">Customer Service Representative</h3>
+            <div class="text-xs text-emerald-400 mt-0.5">Concentrix · Cebu City, PH</div>
+            <div class="font-mono text-xs text-zinc-500 mt-1">Aug 2021 – Dec 2021</div>
+            <p class="text-sm text-zinc-400 mt-2">Handled high-accuracy inbound billing, payment, and account support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills, Certs & Education -->
+    <section id="skills" class="py-16 border-t border-white/5">
+      <div class="mb-10">
+        <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-3">04 / Capabilities</div>
+        <h2 class="text-3xl font-bold tracking-tight">Skills & Credentials</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="glass rounded-2xl p-6">
+          <h3 class="font-semibold text-zinc-100 mb-3">Enablement & Coaching</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Sales Enablement Strategy</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Playbook Development</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Coaching Frameworks</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Calibration Standards</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Team Lead Development</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Change Management</span>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6">
+          <h3 class="font-semibold text-zinc-100 mb-3">Analytics & Revenue Ops</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">KPI Management</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Pipeline Forecasting</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">WBR / MBR / QBR</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">ACV / MRR / ARR</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">Performance Dashboards</span>
+            <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-zinc-300">AI Utilization</span>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6">
+          <h3 class="font-semibold text-zinc-100 mb-3">Certifications & Degree</h3>
+          <ul class="space-y-2.5 text-sm text-zinc-300">
+            <li><span class="text-emerald-400 font-mono text-xs">2025</span> · Lean Six Sigma Yellow Belt (MF Treinamentos)</li>
+            <li><span class="text-emerald-400 font-mono text-xs">2025</span> · Azure AI Essentials (Microsoft & LinkedIn)</li>
+            <li><span class="text-emerald-400 font-mono text-xs">2025</span> · Sales Manager Journey (Skillsoft)</li>
+            <li class="pt-2 border-t border-white/10 text-zinc-400 text-xs">
+              <strong class="text-zinc-200">BSEd Mathematics</strong> · Leyte Normal University (2019)<br/>GWA 1.57 (PH Scale GPA)
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="py-20 border-t border-white/5">
+      <div class="glass rounded-3xl p-8 md:p-12 text-center relative overflow-hidden">
+        <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-3">05 / Let's Build</div>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Ready to scale your sales floor?</h2>
+        <p class="text-zinc-400 mt-3 max-w-xl mx-auto">
+          Whether you need a Sales Enablement leader, a structured coaching system, or help building high-performing offshore sales teams — let’s connect.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="mailto:bernardopapistol@gmail.com" class="px-6 py-3 rounded-xl bg-emerald-500 text-zinc-950 font-semibold hover:bg-emerald-400 transition">
+            Email Me
+          </a>
+          <a href="https://linkedin.com/in/nard-p-018695238" target="_blank" rel="noopener" class="px-6 py-3 rounded-xl border border-white/15 text-zinc-100 font-medium hover:border-emerald-400 transition">
+            Message on LinkedIn ↗
+          </a>
+          <a href="tel:+639938867051" class="px-6 py-3 rounded-xl border border-white/10 text-zinc-300 font-mono text-sm hover:text-white transition">
+            +63 993 886 7051
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/5 py-8 text-center text-xs text-zinc-500">
+    © 2026 Bernardo Papistol, CLSSYB · Cebu City, Philippines · Built for GitHub Pages
+  </footer>
+
+  <script>
+    const els = {
+      teamSize: document.getElementById('teamSize'),
+      monthlyQuota: document.getElementById('monthlyQuota'),
+      currentAttain: document.getElementById('currentAttain'),
+      targetAttain: document.getElementById('targetAttain'),
+      teamSizeVal: document.getElementById('teamSizeVal'),
+      monthlyQuotaVal: document.getElementById('monthlyQuotaVal'),
+      currentAttainVal: document.getElementById('currentAttainVal'),
+      targetAttainVal: document.getElementById('targetAttainVal'),
+      currentRev: document.getElementById('currentRev'),
+      targetRev: document.getElementById('targetRev'),
+      monthlyLift: document.getElementById('monthlyLift'),
+      annualLift: document.getElementById('annualLift'),
+      ptsLift: document.getElementById('ptsLift'),
+      copyBtn: document.getElementById('copyBtn'),
+    };
+
+    const fmt = (n) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n);
+
+    function updateCalc() {
+      const reps = parseInt(els.teamSize.value, 10);
+      const quota = parseInt(els.monthlyQuota.value, 10);
+      const curPct = parseInt(els.currentAttain.value, 10);
+      const tgtPct = parseInt(els.targetAttain.value, 10);
+
+      els.teamSizeVal.textContent = `${reps} reps`;
+      els.monthlyQuotaVal.textContent = fmt(quota);
+      els.currentAttainVal.textContent = `${curPct}%`;
+      els.targetAttainVal.textContent = `${tgtPct}%`;
+
+      const curMonthly = reps * quota * (curPct / 100);
+      const tgtMonthly = reps * quota * (tgtPct / 100);
+      const diffMonthly = tgtMonthly - curMonthly;
+      const diffAnnual = diffMonthly * 12;
+      const pts = tgtPct - curPct;
+
+      els.currentRev.textContent = fmt(curMonthly);
+      els.targetRev.textContent = fmt(tgtMonthly);
+      els.monthlyLift.textContent = (diffMonthly >= 0 ? '+' : '') + fmt(diffMonthly);
+      els.annualLift.textContent = (diffAnnual >= 0 ? '+' : '') + fmt(diffAnnual);
+      els.ptsLift.textContent = (pts >= 0 ? '+' : '') + `${pts} pts`;
+    }
+
+    function applyPreset(reps, quota, cur, tgt) {
+      els.teamSize.value = reps;
+      els.monthlyQuota.value = quota;
+      els.currentAttain.value = cur;
+      els.targetAttain.value = tgt;
+      updateCalc();
+    }
+
+    function copyEstimate() {
+      const text = `Sales Enablement ROI Estimate (by Bernardo Papistol, CLSSYB)\n` +
+        `• Team: ${els.teamSize.value} reps @ ${fmt(els.monthlyQuota.value)}/mo quota\n` +
+        `• Lift: ${els.currentAttain.value}% → ${els.targetAttain.value}% (${els.ptsLift.textContent})\n` +
+        `• Monthly Gain: ${els.monthlyLift.textContent}\n` +
+        `• Annualized Gain: ${els.annualLift.textContent}`;
+      navigator.clipboard.writeText(text).then(() => {
+        els.copyBtn.textContent = 'Copied to clipboard!';
+        setTimeout(() => els.copyBtn.textContent = 'Copy Summary for LinkedIn', 2000);
+      });
+    }
+
+    ['teamSize', 'monthlyQuota', 'currentAttain', 'targetAttain'].forEach(id => {
+      els[id].addEventListener('input', updateCalc);
+    });
+    updateCalc();
+  </script>
+</body>
+</html>
